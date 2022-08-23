@@ -1,9 +1,9 @@
 ###  Tema do projeto: 
-Sistema de app de Supermercado.
+Sistema de delivery
 ### Nome do projeto:
-Mercadinho
+
 ### Objetivo: 
-Aplicativo de entrega apenas para as compras de supermercado
+Sistema de delivery geral: Comida, remédio, roupas, etc.
 ## Integrantes
 ### Benjamim Kim
 Meu nome é Benjamim Kim, sou estudante de Sistemas de informação pelo Mackenzie. 
