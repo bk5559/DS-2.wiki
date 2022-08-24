@@ -1,2 +1,4 @@
 Diagrama de atividades 28/08
-(![Diagrama de atividade](https://user-images.githubusercontent.com/100203298/186428648-9fbabda6-4608-4004-82e8-1b560a8bb3cc.png))
+
+![Diagrama de atividade](https://user-images.githubusercontent.com/100203298/186429185-7a086ce7-8449-4248-b87f-a88e9f7456f9.png)
+
