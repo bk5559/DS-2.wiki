@@ -6,6 +6,10 @@
 
 ![Diagrama de atividade](https://user-images.githubusercontent.com/100203298/186429185-7a086ce7-8449-4248-b87f-a88e9f7456f9.png)
 
+## Diagrama de atividades 19/09
+
+![Diagrama de atividade](https://user-images.githubusercontent.com/100203298/189676174-ac239ac9-0a0d-4ca1-bed2-604212f13b0d.png)
+
 ***
 
 ## Diagrama de Classes de Domínio 04/09
