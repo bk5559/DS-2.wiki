@@ -1,9 +1,11 @@
 ###  Tema do projeto: 
-Sistema de delivery
+
+Sistema de entregas em geral
+
 ### Nome do projeto:
 
 ### Objetivo: 
-Sistema de delivery geral: Comida, remédio, roupas, etc.
+Sistema de entregas em geral: Comida, roupas, farmácia, etc.
 
 ## Integrantes
 
