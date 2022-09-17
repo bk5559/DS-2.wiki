@@ -22,4 +22,8 @@
 
 - Especificações de Casos de uso:
 
+
+
 - Figma:
+
+![Protótipo de Devolução do Produto](https://user-images.githubusercontent.com/102745879/190872735-647caec5-e3e6-42fc-afc0-114eac000873.png)
