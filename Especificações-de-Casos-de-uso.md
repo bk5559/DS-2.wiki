@@ -22,7 +22,7 @@
 
 - Especificações de Casos de uso:
 
-[Especificacao_Caso_de_Uso_devolver_pedido.docx.pdf](https://github.com/bk5559/DS-2/files/9592441/Especificacao_Caso_de_Uso_devolver_pedido.pdf)
+[Especificacao_Caso_de_Uso_devolver_pedido.pdf](https://github.com/bk5559/DS-2/files/9592443/Especificacao_Caso_de_Uso_devolver_pedido.pdf)
 
 - Figma:
 
