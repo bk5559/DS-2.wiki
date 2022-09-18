@@ -16,10 +16,13 @@
 
 ## Benjamim Kim - Cancelar pedido
 
+![Figma cancelar pedido](https://user-images.githubusercontent.com/100203298/190882181-9e06898e-d25d-4014-bc7a-8684e48c8d91.png)
+
 
 - Especificações de Casos de uso:
 [Casodeuso-Benjamim Kim.pdf](https://github.com/bk5559/DS-2/files/9584434/Casodeuso-Benjamim.Kim.pdf)
 - Figma:
+
 
 ## Antônio Biasotti Amorim - Devolver produto
 
