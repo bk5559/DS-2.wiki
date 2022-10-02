@@ -1,8 +1,5 @@
 # Especificações de Casos de uso e Protótipo
 
-
-![Casosdeuso](https://user-images.githubusercontent.com/100203298/190649485-8b4d9958-cd76-4041-8340-8a6f2fa59810.png)
-
 ## Gabriel Moreira Cabral - Fazer pedido
 
 
