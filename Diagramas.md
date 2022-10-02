@@ -1,8 +1,7 @@
 # Diagramas
 
 ## Diagrama de Casos de Uso 17/09
-
-![DiagramadeCasosdeUso](https://user-images.githubusercontent.com/100203298/190881052-9e1e8faa-491d-4079-afc1-110453a5c3f2.png)
+![diagramacasodeuso](https://user-images.githubusercontent.com/100203298/193481918-43967344-3bd6-499f-9402-d2e5982936b6.png)
 
 
 ## Diagrama de atividades 28/08
