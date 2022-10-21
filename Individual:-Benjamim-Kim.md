@@ -1,4 +1,12 @@
-## Diagrama de Sequência do caso de uso: Cancelar pedido
+## Benjamim Kim - Cancelar pedido
+
+- Especificações de Casos de uso: [Casodeuso-Benjamim Kim.pdf](https://github.com/bk5559/DS-2/files/9584434/Casodeuso-Benjamim.Kim.pdf)
+
+- Figma:
+
+![Figma cancelar pedido](https://user-images.githubusercontent.com/100203298/190882296-bf0c5fe5-cb55-4cbb-ae23-be843b117678.png)
+
+## Diagrama de Sequência do caso de uso: Cancelar pedido 30/10
 ### Feito por: Benjamim Kim
 
 
