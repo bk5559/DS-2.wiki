@@ -10,7 +10,7 @@
 
 ![fazerpedido](https://user-images.githubusercontent.com/100203298/190880371-64c4c5af-9a06-4667-9360-f4cab26942e8.png)
 
-## Diagrama de Sequência do caso de uso: Cancelar pedido
+## Diagrama de Sequência do caso de uso: Fazer pedido
 ### Feito por: Gabriel Moreira Cabral
 
 
