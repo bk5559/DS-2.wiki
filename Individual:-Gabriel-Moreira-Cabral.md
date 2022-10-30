@@ -14,6 +14,7 @@
 ### Feito por: Gabriel Moreira Cabral
 
 
+![Diagrama sequencia (2)](https://user-images.githubusercontent.com/100203298/198858986-8ebed6f1-7661-4d84-8bf0-a54c38522a52.jpeg)
 
 
 *** 
