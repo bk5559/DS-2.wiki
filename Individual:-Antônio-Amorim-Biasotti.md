@@ -9,6 +9,7 @@
 ## Diagrama de Sequência do caso de uso: Devolver produto
 ### Feito por: Antônio Amorim Biasotti
 
+![Diagrama sequencia](https://user-images.githubusercontent.com/100203298/198857901-3bb29e06-3f23-4da2-bb03-d2878f95d6ab.jpeg)
 
 
 
