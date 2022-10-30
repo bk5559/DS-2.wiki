@@ -12,9 +12,10 @@
 
 ## Diagrama de Sequência do caso de uso: Fazer pedido
 ### Feito por: Gabriel Moreira Cabral
+![Diagrama em branco](https://user-images.githubusercontent.com/100203298/198859106-d0867062-a1d3-439e-aeed-ed9655cd37c3.jpeg)
 
 
-![Diagrama sequencia (2)](https://user-images.githubusercontent.com/100203298/198858986-8ebed6f1-7661-4d84-8bf0-a54c38522a52.jpeg)
+
 
 
 *** 
