@@ -14,8 +14,11 @@
 ### Feito por: Gabriel Moreira Cabral
 ![Diagrama em branco](https://user-images.githubusercontent.com/100203298/198859106-d0867062-a1d3-439e-aeed-ed9655cd37c3.jpeg)
 
+***
+## Diagrama de Classes de Projeto: Fazer pedido
+### Feito por: Gabriel Moreira Cabral
 
 
-
+![Diagrama de Classes de Projeto](https://user-images.githubusercontent.com/100203298/199064070-9f749041-d382-4ff9-95b7-c5ffb6550c92.jpeg)
 
 *** 
