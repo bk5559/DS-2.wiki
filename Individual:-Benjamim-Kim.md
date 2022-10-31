@@ -14,4 +14,8 @@
 
 *** 
 ##  Diagrama de Classes de Projeto: Cancelar pedido 02/11
+### Feito por: Benjamim Kim
+
 ![Diagrama de Classes de Projeto](https://user-images.githubusercontent.com/100203298/199048252-9f525ad7-424c-4d5b-8573-8f52b219c246.jpeg)
+
+***
