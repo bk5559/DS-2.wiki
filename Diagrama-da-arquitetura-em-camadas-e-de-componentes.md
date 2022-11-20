@@ -1,6 +1,8 @@
 ## Diagrama de Camadas
 
-![image](https://user-images.githubusercontent.com/100203298/202880070-4559e595-a866-4367-aa9d-9111976822ea.png)
+![image](https://user-images.githubusercontent.com/100203298/202933186-dfcfdd96-a176-4f1e-8d0b-c55626f9c8bc.png)
+
+
 ***
 
 ## Diagrama de Componentes
