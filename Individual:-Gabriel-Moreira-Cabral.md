@@ -12,7 +12,7 @@
 
 ## Diagrama de Sequência do caso de uso: Fazer pedido
 ### Feito por: Gabriel Moreira Cabral
-![Diagrama em branco](https://user-images.githubusercontent.com/100203298/198859106-d0867062-a1d3-439e-aeed-ed9655cd37c3.jpeg)
+![diagrama de sequencia](https://github.com/bk5559/DS-2/blob/main/Diagramasequencia.jpeg)
 
 ***
 ## Diagrama de Classes de Projeto: Fazer pedido
