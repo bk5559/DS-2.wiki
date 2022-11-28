@@ -1,7 +1,6 @@
 ## Diagrama de Camadas
 
-![image](https://user-images.githubusercontent.com/100203298/202933186-dfcfdd96-a176-4f1e-8d0b-c55626f9c8bc.png)
-
+![Diagrama de Camadas](https://user-images.githubusercontent.com/100203298/204187111-b3c41551-ce94-46c2-a424-eb11548732d9.jpeg)
 
 ***
 
