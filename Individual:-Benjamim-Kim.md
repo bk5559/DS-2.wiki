@@ -4,7 +4,8 @@
 
 - Figma: https://www.figma.com/proto/qENLsqN3Nwn3ShfyFvPOuy/Untitled?node-id=1%3A615&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A615
 
-![Figma cancelar pedido](https://user-images.githubusercontent.com/100203298/204311887-30ad2f73-81a3-4ffa-9501-d13eb92f7ecc.png)
+![Figma cancelar pedido](https://user-images.githubusercontent.com/100203298/204312766-ab66637b-0c24-48fc-bad4-8f62a0df34e3.png)
+
 
 
 ## Diagrama de Sequência do caso de uso: Cancelar pedido 30/10
