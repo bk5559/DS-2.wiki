@@ -9,13 +9,12 @@
 ## Diagrama de Sequência do caso de uso: Devolver produto
 ### Feito por: Antônio Amorim Biasotti
 
-![Diagrama sequencia](https://user-images.githubusercontent.com/100203298/198857901-3bb29e06-3f23-4da2-bb03-d2878f95d6ab.jpeg)
-
 ***
+![Diagramasequenciaantoniocorrigido](https://user-images.githubusercontent.com/102745879/204257237-bcaad9eb-6912-4ee3-aff0-28ba57a7eb87.jpeg)
 
 ## Diagrama de Classes de Projeto 
 ### Feito por: Antônio Amorim Biasotti
 
-![Diagrama de Classes de Projeto](https://user-images.githubusercontent.com/100203298/199058240-6f6495c4-75a1-4f86-a478-e7e59523494e.jpeg)
+![diagramaclassedeprojeto](https://user-images.githubusercontent.com/102745879/204257354-51b322c7-b126-4738-9bef-0b43d55ed679.jpeg)
 
 *** 
