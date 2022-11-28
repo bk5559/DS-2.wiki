@@ -9,13 +9,13 @@
 ## Diagrama de Sequência do caso de uso: Cancelar pedido 30/10
 ### Feito por: Benjamim Kim
 
+![Diagramasequencia](https://user-images.githubusercontent.com/100203298/204190576-9b11f1ee-88fe-4a85-b7cc-5688d6c1df4d.jpg)
 
-![Diagrama de Sequência](https://user-images.githubusercontent.com/100203298/197201446-6387599c-8196-44f1-a7e6-43b5b499ad35.png)
 
 *** 
 ##  Diagrama de Classes de Projeto: Cancelar pedido 02/11
 ### Feito por: Benjamim Kim
 
-![Diagrama de Classes de Projeto](https://user-images.githubusercontent.com/100203298/199048252-9f525ad7-424c-4d5b-8573-8f52b219c246.jpeg)
+![Diagrama de Classes de Projeto corrigido](https://user-images.githubusercontent.com/100203298/204190637-45d90a0d-ebf5-4101-91b7-e979b90e1779.jpeg)
 
 ***
