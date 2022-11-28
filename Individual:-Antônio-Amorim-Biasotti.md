@@ -9,7 +9,6 @@
 ## Diagrama de Sequência do caso de uso: Devolver produto
 ### Feito por: Antônio Amorim Biasotti
 
-***
 ![Diagramasequenciaantoniocorrigido](https://user-images.githubusercontent.com/102745879/204257237-bcaad9eb-6912-4ee3-aff0-28ba57a7eb87.jpeg)
 
 ## Diagrama de Classes de Projeto 
