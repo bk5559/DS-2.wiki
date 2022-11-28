@@ -7,8 +7,6 @@
 
 
 - Figma:
-
-![fazerpedido](https://user-images.githubusercontent.com/100203298/190880371-64c4c5af-9a06-4667-9360-f4cab26942e8.png)
 ![fazerpedido](https://github.com/bk5559/DS-2/blob/main/Prot%C3%B3tipo%20-%20Pedido(1).png)
 ![fazerpedido2](https://github.com/bk5559/DS-2/blob/main/Prot%C3%B3tipo%20-%20Pedido(2).png)
 
