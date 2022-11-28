@@ -2,9 +2,10 @@
 
 - Especificações de Casos de uso: [Casodeuso-Benjamim Kim.pdf](https://github.com/bk5559/DS-2/files/9584434/Casodeuso-Benjamim.Kim.pdf)
 
-- Figma:
+- Figma: https://www.figma.com/proto/qENLsqN3Nwn3ShfyFvPOuy/Untitled?node-id=1%3A615&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=1%3A615
 
-![Figma cancelar pedido](https://user-images.githubusercontent.com/100203298/190882296-bf0c5fe5-cb55-4cbb-ae23-be843b117678.png)
+![Figma cancelar pedido](https://user-images.githubusercontent.com/100203298/204311887-30ad2f73-81a3-4ffa-9501-d13eb92f7ecc.png)
+
 
 ## Diagrama de Sequência do caso de uso: Cancelar pedido 30/10
 ### Feito por: Benjamim Kim
